@@ -1,0 +1,232 @@
+{
+  "SWFT-AHM-380001": {
+    "hubName": "Ahmedabad Central Hub",
+    "city": "Ahmedabad",
+    "pincode": "380001"
+  },
+  "SWFT-ANA-388001": {
+    "hubName": "Anand Charotar Hub",
+    "city": "Anand",
+    "pincode": "388001"
+  },
+  "SWFT-BHA-364001": {
+    "hubName": "Bhavnagar Port Hub",
+    "city": "Bhavnagar",
+    "pincode": "364001"
+  },
+  "SWFT-GAN-382010": {
+    "hubName": "Gandhinagar Capital Hub",
+    "city": "Gandhinagar",
+    "pincode": "382010"
+  },
+  "SWFT-JAM-361001": {
+    "hubName": "Jamnagar Brass City Hub",
+    "city": "Jamnagar",
+    "pincode": "361001"
+  },
+  "SWFT-RAJ-360001": {
+    "hubName": "Rajkot Maintenance Hub",
+    "city": "Rajkot",
+    "pincode": "360001"
+  },
+  "SWFT-SUR-395003": {
+    "hubName": "Surat Diamond City Hub",
+    "city": "Surat",
+    "pincode": "395003"
+  },
+  "SWFT-VAD-390001": {
+    "hubName": "Vadodara Express Hub",
+    "city": "Vadodara",
+    "pincode": "390001"
+  },
+  "SWFT-BHO-462001": {
+    "hubName": "Bhopal Lake City Hub",
+    "city": "Bhopal",
+    "pincode": "462001"
+  },
+  "SWFT-IND-452001": {
+    "hubName": "Indore Malwa Hub",
+    "city": "Indore",
+    "pincode": "452001"
+  },
+  "SWFT-MUM-400001": {
+    "hubName": "Mumbai Western Gateway Hub",
+    "city": "Mumbai",
+    "pincode": "400001"
+  },
+  "SWFT-NAG-440001": {
+    "hubName": "Nagpur Zero Mile Hub",
+    "city": "Nagpur",
+    "pincode": "440001"
+  },
+  "SWFT-NAS-422001": {
+    "hubName": "Nashik Wine City Hub",
+    "city": "Nashik",
+    "pincode": "422001"
+  },
+  "SWFT-PAN-403001": {
+    "hubName": "Panaji Konkan Hub",
+    "city": "Panaji",
+    "pincode": "403001"
+  },
+  "SWFT-PUN-411001": {
+    "hubName": "Pune Deccan Hub",
+    "city": "Pune",
+    "pincode": "411001"
+  },
+  "SWFT-RAI-492001": {
+    "hubName": "Raipur Central Hub",
+    "city": "Raipur",
+    "pincode": "492001"
+  },
+  "SWFT-THA-400601": {
+    "hubName": "Thane Metro Hub",
+    "city": "Thane",
+    "pincode": "400601"
+  },
+  "SWFT-AMR-143001": {
+    "hubName": "Amritsar Golden Hub",
+    "city": "Amritsar",
+    "pincode": "143001"
+  },
+  "SWFT-CHA-160001": {
+    "hubName": "Chandigarh Tricity Hub",
+    "city": "Chandigarh",
+    "pincode": "160001"
+  },
+  "SWFT-DEH-248001": {
+    "hubName": "Dehradun Valley Hub",
+    "city": "Dehradun",
+    "pincode": "248001"
+  },
+  "SWFT-GUR-122001": {
+    "hubName": "Gurugram Cyber Hub",
+    "city": "Gurugram",
+    "pincode": "122001"
+  },
+  "SWFT-JAI-302001": {
+    "hubName": "Jaipur Pink City Hub",
+    "city": "Jaipur",
+    "pincode": "302001"
+  },
+  "SWFT-JAM-180001": {
+    "hubName": "Jammu Northern Hub",
+    "city": "Jammu",
+    "pincode": "180001"
+  },
+  "SWFT-JOD-342001": {
+    "hubName": "Jodhpur Marwar Hub",
+    "city": "Jodhpur",
+    "pincode": "342001"
+  },
+  "SWFT-KAN-208001": {
+    "hubName": "Kanpur Industrial Hub",
+    "city": "Kanpur",
+    "pincode": "208001"
+  },
+  "SWFT-LUC-226001": {
+    "hubName": "Lucknow Awadh Hub",
+    "city": "Lucknow",
+    "pincode": "226001"
+  },
+  "SWFT-LUD-141001": {
+    "hubName": "Ludhiana Logistics Hub",
+    "city": "Ludhiana",
+    "pincode": "141001"
+  },
+  "SWFT-NEW-110001": {
+    "hubName": "New Delhi NCR Hub",
+    "city": "New Delhi",
+    "pincode": "110001"
+  },
+  "SWFT-NOI-201301": {
+    "hubName": "Noida Express Hub",
+    "city": "Noida",
+    "pincode": "201301"
+  },
+  "SWFT-UDA-313001": {
+    "hubName": "Udaipur Mewar Hub",
+    "city": "Udaipur",
+    "pincode": "313001"
+  },
+  "SWFT-VAR-221001": {
+    "hubName": "Varanasi Kashi Hub",
+    "city": "Varanasi",
+    "pincode": "221001"
+  },
+  "SWFT-BEN-560001": {
+    "hubName": "Bengaluru Silicon Hub",
+    "city": "Bengaluru",
+    "pincode": "560001"
+  },
+  "SWFT-CHE-600001": {
+    "hubName": "Chennai Coastal Hub",
+    "city": "Chennai",
+    "pincode": "600001"
+  },
+  "SWFT-COI-641001": {
+    "hubName": "Coimbatore Textile Hub",
+    "city": "Coimbatore",
+    "pincode": "641001"
+  },
+  "SWFT-HYD-500001": {
+    "hubName": "Hyderabad Hi-Tech Hub",
+    "city": "Hyderabad",
+    "pincode": "500001"
+  },
+  "SWFT-KOC-682001": {
+    "hubName": "Kochi Harbour Hub",
+    "city": "Kochi",
+    "pincode": "682001"
+  },
+  "SWFT-MAD-625001": {
+    "hubName": "Madurai Temple City Hub",
+    "city": "Madurai",
+    "pincode": "625001"
+  },
+  "SWFT-MYS-570001": {
+    "hubName": "Mysuru Heritage Hub",
+    "city": "Mysuru",
+    "pincode": "570001"
+  },
+  "SWFT-THI-695001": {
+    "hubName": "Thiruvananthapuram South Hub",
+    "city": "Thiruvananthapuram",
+    "pincode": "695001"
+  },
+  "SWFT-VIJ-520001": {
+    "hubName": "Vijayawada Krishna Hub",
+    "city": "Vijayawada",
+    "pincode": "520001"
+  },
+  "SWFT-VIS-530001": {
+    "hubName": "Visakhapatnam Vizag Hub",
+    "city": "Visakhapatnam",
+    "pincode": "530001"
+  },
+  "SWFT-BHU-751001": {
+    "hubName": "Bhubaneswar Kalinga Hub",
+    "city": "Bhubaneswar",
+    "pincode": "751001"
+  },
+  "SWFT-GUW-781001": {
+    "hubName": "Guwahati Northeast Hub",
+    "city": "Guwahati",
+    "pincode": "781001"
+  },
+  "SWFT-KOL-700001": {
+    "hubName": "Kolkata Eastern Gateway Hub",
+    "city": "Kolkata",
+    "pincode": "700001"
+  },
+  "SWFT-PAT-800001": {
+    "hubName": "Patna Magadh Hub",
+    "city": "Patna",
+    "pincode": "800001"
+  },
+  "SWFT-RAN-834001": {
+    "hubName": "Ranchi Jharkhand Hub",
+    "city": "Ranchi",
+    "pincode": "834001"
+  }
+}
