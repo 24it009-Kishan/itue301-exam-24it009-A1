@@ -242,13 +242,4 @@ When SwiftParcel is scaled horizontally to **3 Node.js backend instances** behin
 
 ---
 
-## Screenshots Checklist (For Practical Submission)
 
-- [ ] **Login / Register Page** showing SwiftParcel dashboard branding
-- [ ] **Book Parcel Page** with live dynamic fare calculation & returned `trackingId` banner
-- [ ] **My Parcels Page** showing coloured status badges, `EXPRESS` badge, filter tabs, and `Cancel` button only on `booked` parcels
-- [ ] **Agent Panel** showing operational/non-operational hub toggles (`X-Cache` badge) and parcel status progression
-- [ ] **Vite Build Output** showing separate `AgentPanel-*.js` chunk
-- [ ] **Chrome DevTools Network Tab (Slow 3G)** showing `AgentPanel` chunk lazy-loaded only on `/agent`
-- [ ] **Postman Collection Results** for all 8 APIs including `X-Cache: MISS` / `X-Cache: HIT` timings and error responses (`400`, `401`, `403`, `404`, `409`)
-- [ ] **Backend Terminal Logs** showing `[HTTP]` request timings and `[NOTIFY] start` / `[NOTIFY] done` (2 seconds after `POST /api/v1/parcels` returns)
